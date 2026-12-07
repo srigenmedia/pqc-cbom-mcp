@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.srigenmedia/pqc-cbom-mcp",
+  "title": "PQC CBOM & TLS 1.3 X25519MLKEM768 Auditor",
+  "description": "CycloneDX 1.6 CBOM scanner, HNDL P0/P1/P2 audit, and TLS 1.3 X25519MLKEM768 probe MCP App.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/srigenmedia/pqc-cbom-mcp",
+  "repository": {
+    "url": "https://github.com/srigenmedia/pqc-cbom-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/srigenmedia/pqc-cbom-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ]
+}

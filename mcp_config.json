@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pqc_cbom_mcp": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/src/pqc_cbom_mcp/server.py"
+      ]
+    }
+  }
+}

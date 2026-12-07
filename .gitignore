@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+ui/node_modules/
+ui/dist/app.bundle.js
+*.egg-info/
+dist/
+build/
+.env

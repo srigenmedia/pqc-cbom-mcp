@@ -1,0 +1,20 @@
+{
+  "name": "pqc-cbom-mcp",
+  "displayName": "PQC CBOM Auditor",
+  "version": "1.0.0",
+  "description": "Post-quantum cryptography readiness auditor emitting CycloneDX 1.6 CBOM JSON, HNDL P0/P1/P2 scores, and live RFC 8446 X25519MLKEM768 TLS 1.3 probes with an interactive UI.",
+  "logo": "assets/icon.svg",
+  "author": {
+    "name": "SriGen Media",
+    "url": "https://srigenmedia.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srigenmedia/pqc-cbom-mcp"
+  },
+  "suggestedPrompts": [
+    "Open PQC CBOM Auditor and probe cloudflare.com for TLS 1.3 X25519MLKEM768 support",
+    "Scan this repository for quantum-vulnerable cryptography and generate a CycloneDX 1.6 CBOM",
+    "Verify SSRF safety and HNDL P0/P1/P2 readiness rules via offline self-test"
+  ]
+}

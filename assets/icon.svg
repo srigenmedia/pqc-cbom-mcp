@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="PQC CBOM Auditor" fill="none">
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#0F172A" stroke="#0EA5E9" stroke-width="5"/>
+  <path d="M64 26L96 38V63C96 82.8 82.3 97.6 64 103C45.7 97.6 32 82.8 32 63V38L64 26Z" fill="#0C4A6E" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="52" y="57" width="24" height="20" rx="4" fill="#0F172A" stroke="#34D399" stroke-width="3.5"/>
+  <path d="M57 57V51C57 47.1 60.1 44 64 44C67.9 44 71 47.1 71 51V57" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="64" cy="67" r="3" fill="#34D399"/>
+</svg>
