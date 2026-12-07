@@ -4,6 +4,7 @@ __pycache__/
 ui/node_modules/
 ui/dist/app.bundle.js
 *.egg-info/
-dist/
-build/
+/dist/
+/build/
+!ui/dist/app.html
 .env
